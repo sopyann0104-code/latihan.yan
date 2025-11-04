@@ -1,0 +1,2 @@
+# latihan.yan
+sopyan,yusup
